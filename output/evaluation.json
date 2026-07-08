@@ -1,0 +1,67 @@
+﻿{
+  "total": 20,
+  "predicted_hallucinations": 18,
+  "truth_hallucinations": 18,
+  "confusion_matrix": {
+    "tp": 18,
+    "fp": 0,
+    "fn": 0,
+    "tn": 2
+  },
+  "metrics": {
+    "recall": 1.0,
+    "precision": 1.0,
+    "accuracy": 1.0,
+    "f1": 1.0
+  },
+  "false_negatives": [],
+  "false_positives": [],
+  "type_mismatches": [],
+  "type_accuracy": {
+    "优惠编造": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "信息编造": {
+      "correct": 3,
+      "total": 3,
+      "accuracy": 1.0
+    },
+    "信息遗漏": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "参数编造": {
+      "correct": 4,
+      "total": 4,
+      "accuracy": 1.0
+    },
+    "安全误导": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "政策偏差": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "政策编造": {
+      "correct": 1,
+      "total": 1,
+      "accuracy": 1.0
+    },
+    "能力越界": {
+      "correct": 4,
+      "total": 4,
+      "accuracy": 1.0
+    }
+  },
+  "missing_predictions": [],
+  "extra_predictions": [],
+  "error_cause_summary": [
+    "本次没有漏报或误报；剩余风险主要是不同 LLM 多次运行时可能出现轻微分类波动。"
+  ]
+}

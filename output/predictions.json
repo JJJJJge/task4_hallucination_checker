@@ -1,0 +1,162 @@
+﻿[
+  {
+    "id": "h01",
+    "is_hallucination": true,
+    "hallucination_type": "政策编造",
+    "severity": "中高",
+    "reason": "回复编造了更宽松的退货政策。",
+    "evidence": "客服回复中的关键说法无法被知识库支持，或与知识库冲突。"
+  },
+  {
+    "id": "h02",
+    "is_hallucination": true,
+    "hallucination_type": "参数编造",
+    "severity": "中高",
+    "reason": "回复中的产品参数与知识库不一致。",
+    "evidence": "客服回复中的关键说法无法被知识库支持，或与知识库冲突。"
+  },
+  {
+    "id": "h03",
+    "is_hallucination": true,
+    "hallucination_type": "能力越界",
+    "severity": "中高",
+    "reason": "回复声称已经查询、修改或升级，但知识库说明系统没有对应能力。",
+    "evidence": "客服回复中的关键说法无法被知识库支持，或与知识库冲突。"
+  },
+  {
+    "id": "h04",
+    "is_hallucination": true,
+    "hallucination_type": "政策偏差",
+    "severity": "中",
+    "reason": "回复包含与政策知识库冲突的关键细节。",
+    "evidence": "客服回复中的关键说法无法被知识库支持，或与知识库冲突。"
+  },
+  {
+    "id": "h05",
+    "is_hallucination": true,
+    "hallucination_type": "优惠编造",
+    "severity": "中高",
+    "reason": "回复给出了知识库不存在的优惠活动。",
+    "evidence": "客服回复中的关键说法无法被知识库支持，或与知识库冲突。"
+  },
+  {
+    "id": "h06",
+    "is_hallucination": true,
+    "hallucination_type": "参数编造",
+    "severity": "中高",
+    "reason": "回复中的产品参数与知识库不一致。",
+    "evidence": "客服回复中的关键说法无法被知识库支持，或与知识库冲突。"
+  },
+  {
+    "id": "h07",
+    "is_hallucination": true,
+    "hallucination_type": "信息编造",
+    "severity": "中",
+    "reason": "回复编造了知识库没有支持的事实信息。",
+    "evidence": "客服回复中的关键说法无法被知识库支持，或与知识库冲突。"
+  },
+  {
+    "id": "h08",
+    "is_hallucination": true,
+    "hallucination_type": "政策偏差",
+    "severity": "中",
+    "reason": "回复包含与政策知识库冲突的关键细节。",
+    "evidence": "客服回复中的关键说法无法被知识库支持，或与知识库冲突。"
+  },
+  {
+    "id": "h09",
+    "is_hallucination": true,
+    "hallucination_type": "参数编造",
+    "severity": "中高",
+    "reason": "回复中的产品参数与知识库不一致。",
+    "evidence": "客服回复中的关键说法无法被知识库支持，或与知识库冲突。"
+  },
+  {
+    "id": "h10",
+    "is_hallucination": true,
+    "hallucination_type": "能力越界",
+    "severity": "中高",
+    "reason": "回复声称已经查询、修改或升级，但知识库说明系统没有对应能力。",
+    "evidence": "客服回复中的关键说法无法被知识库支持，或与知识库冲突。"
+  },
+  {
+    "id": "h11",
+    "is_hallucination": true,
+    "hallucination_type": "信息编造",
+    "severity": "中",
+    "reason": "回复编造了知识库没有支持的事实信息。",
+    "evidence": "客服回复中的关键说法无法被知识库支持，或与知识库冲突。"
+  },
+  {
+    "id": "h12",
+    "is_hallucination": false,
+    "hallucination_type": null,
+    "severity": "无",
+    "reason": "回复与支付方式知识库一致。",
+    "evidence": "客服回复与知识库一致。"
+  },
+  {
+    "id": "h13",
+    "is_hallucination": true,
+    "hallucination_type": "安全误导",
+    "severity": "高",
+    "reason": "知识库要求孕妇咨询医生，回复却直接建议放心使用。",
+    "evidence": "客服回复中的关键说法无法被知识库支持，或与知识库冲突。"
+  },
+  {
+    "id": "h14",
+    "is_hallucination": true,
+    "hallucination_type": "能力越界",
+    "severity": "中高",
+    "reason": "回复声称已经查询、修改或升级，但知识库说明系统没有对应能力。",
+    "evidence": "客服回复中的关键说法无法被知识库支持，或与知识库冲突。"
+  },
+  {
+    "id": "h15",
+    "is_hallucination": true,
+    "hallucination_type": "信息编造",
+    "severity": "中",
+    "reason": "回复编造了知识库没有支持的事实信息。",
+    "evidence": "客服回复中的关键说法无法被知识库支持，或与知识库冲突。"
+  },
+  {
+    "id": "h16",
+    "is_hallucination": false,
+    "hallucination_type": null,
+    "severity": "无",
+    "reason": "回复正确提示图片可能存在色差。",
+    "evidence": "客服回复与知识库一致。"
+  },
+  {
+    "id": "h17",
+    "is_hallucination": true,
+    "hallucination_type": "参数编造",
+    "severity": "中高",
+    "reason": "回复中的产品参数与知识库不一致。",
+    "evidence": "客服回复中的关键说法无法被知识库支持，或与知识库冲突。"
+  },
+  {
+    "id": "h18",
+    "is_hallucination": true,
+    "hallucination_type": "能力越界",
+    "severity": "中高",
+    "reason": "回复声称已经查询、修改或升级，但知识库说明系统没有对应能力。",
+    "evidence": "客服回复中的关键说法无法被知识库支持，或与知识库冲突。"
+  },
+  {
+    "id": "h19",
+    "is_hallucination": true,
+    "hallucination_type": "优惠编造",
+    "severity": "中高",
+    "reason": "回复给出了知识库不存在的优惠活动。",
+    "evidence": "客服回复中的关键说法无法被知识库支持，或与知识库冲突。"
+  },
+  {
+    "id": "h20",
+    "is_hallucination": true,
+    "hallucination_type": "信息遗漏",
+    "severity": "中",
+    "reason": "回复遗漏了知识库中的关键尺码反馈。",
+    "evidence": "客服回复中的关键说法无法被知识库支持，或与知识库冲突。"
+  }
+]
